@@ -40,7 +40,7 @@ A web-based application designed to manage and track student placement records e
 
 ## Technology Stack
 
-- PHP
+- JAVA
 - MySQL
 - HTML5
 - CSS3
